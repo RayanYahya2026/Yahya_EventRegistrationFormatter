@@ -1,3 +1,4 @@
+#Version 2: Added Student Event Registration String formatting
 # Student Event Registration - Version 2
 
 # Get student and event information
