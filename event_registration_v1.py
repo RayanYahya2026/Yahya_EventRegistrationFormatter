@@ -1,4 +1,4 @@
-#Version 1: Deadline and Date input and output
+#Version 1: Student Event Registration input and output
 # Student Event Registration - Basic input and Output
 
 first_name = input("Enter first name: ")
