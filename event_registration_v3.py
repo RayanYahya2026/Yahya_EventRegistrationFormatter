@@ -1,3 +1,4 @@
+#Version 3: Added Student Event Registration Date formatting
 # Student Event Registration - Version 3
 
 import datetime
